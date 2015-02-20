@@ -10,9 +10,20 @@ Hardware: 2012 MacPro, dual 6-core Intel Xeon E5645 @ 2.4GHz with hyperthreading
 OS: Ubuntu Linux 14.04LTS 64bit.
 Software: QIIME 1.8.0-dev and many useful accessories...
 
-If your system is terribly different from mine (OS mainly), these scripts might not work very well for you.
+If your system is terribly different from mine (OS mainly), these scripts might not work very well for you.  If they do work, it is probably worthwhile to do a fresh git pull command about once a week as I am regularly tweaking these scripts to be more efficient, provide more meaningful output, and to stay functional as various dependencies change.
+
+***
 
 ## # Script descriptions:
 
-### akutils_config_utility.sh:
-sacsa
+**akutils_config_utility.sh:** This is the backend for several of these scripts.  Before you do anything, run this script to get all of your references and global settings properly set up.  Some of the references that you set in this utility still don't function, but will probably change at some point.
+
+## # Fastq file handling:
+**concatenate_fastqs.sh:** For two fastq files in phase (reads in the same order), combines the sequences and quality scores, file 1 in front of file 2.  Useful if you want to demultiplex as with single indexes, but you have two index reads.
+**Single_indexed_fqjoin_workflow.sh:** Using the excellent utility fastq-join from ea-utils, joins paired end Illumina data with a separate single indexing read.  Output will be two files, rd.fq and idx.fq.
+**Dual_indexed_fqjoin_workflow.sh:** Same as above, but in case you have two index reads.  Output is still rd.fq and idx.fq.
+**strip_primers.sh:** Using ea-utils functions and taking raw fastq files, a list of primer sequences (rev/comp orientation), and a QIIME-formatted mapping file as input (indexes correctly oriented), removes primers or adapters from your sequence files.
+**strip_primers_parallel.sh:** Parallel implementation of strip_primers.sh, but is not leaving the read files in phase with the index file.  Still useful for genomic data sets if the samples are already demultiplexed.
+**primers.16S.ITS.fa:** List of 16S and ITS2 primers in nondegenerate, fasta format for use with sequencing runs generated at NAU EnGGen facility.  Pass this in to strip_primers.sh.
+
+
