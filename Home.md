@@ -12,5 +12,5 @@ Software: QIIME 1.8.0-dev and many useful accessories...
 
 If your system is terribly different from mine (OS mainly), these scripts might not work very well for you.
 
-# Script descriptions:
+## # Script descriptions:
 
