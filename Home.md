@@ -14,3 +14,5 @@ If your system is terribly different from mine (OS mainly), these scripts might 
 
 ## # Script descriptions:
 
+### akutils_config_utility.sh:
+sacsa
