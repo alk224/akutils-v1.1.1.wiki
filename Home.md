@@ -43,7 +43,7 @@ chained_workflow-custom_openref.sh
 ## # QIIME core analyses workflows:
 cdiv_for_normalized_tables.sh  
 cdiv_for_nonnormalized_tables.sh  
-**[mapcats.sh](https://github.com/alk224/akutils/wiki/mapcats.sh):**  
+**[mapcats.sh](https://github.com/alk224/akutils/wiki/mapcats.sh):** Lists the category headers for your QIIME-formatted mapping file.  Useful if reviewing categories prior to a cdiv script.
 
 ## # Database handling:
 db_format.sh  
