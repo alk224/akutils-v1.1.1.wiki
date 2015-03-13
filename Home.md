@@ -52,8 +52,8 @@ All OTU picking workflows take input read files (must be named rd.fq and idx.fq)
 **[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):** Main OTU picking with Swarm (de novo).  Adjust swarm resolution in your parameter file.  
 
 ## # QIIME core analyses workflows:
-**[cdiv_for_normalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_normalized_tables.sh):** Runs a series of analysis scripts against your normalized OTU table and provides html output.
-[cdiv_for_nonnormalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_nonnormalized_tables.sh)  
+**[cdiv_for_normalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_normalized_tables.sh):** Runs a series of analysis scripts against your normalized (eg, CSS) OTU table and provides html output.  Does not yield alpha diversity output (use nonnormalized workflow).  
+**[cdiv_for_nonnormalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_nonnormalized_tables.sh):** Runs a series of scripts on your OTU table and provides html output.  Utilizes rarefaction for various comparisons and produces alpha diversity output.  
 **[mapcats.sh](https://github.com/alk224/akutils/wiki/mapcats.sh):** Lists the category headers for your QIIME-formatted mapping file.  Useful if reviewing categories prior to a cdiv script.
 
 ## # Database handling:
