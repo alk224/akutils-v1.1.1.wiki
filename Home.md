@@ -45,11 +45,12 @@ All OTU picking workflows take input read files (must be named rd.fq and idx.fq)
 6) filter_observations_by_sample.py (not in QIIME, get it here: https://gist.github.com/adamrp/7591573)  
 7) normalize_table.py (CSS mode)  
  
-chained_workflow-blast.sh  
-chained_workflow-cdhit.sh  
-chained_workflow-openref.sh  
-chained_workflow-custom_openref.sh  
-**[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):** Main OTU picking with Swarm.  Adjust value for d in your parameter file.
+chained_workflow-blast.sh: Uses BLAST as the main OTU picker (closed reference).  Adjust similarity threshold in your parameter file.  
+chained_workflow-cdhit.sh: Uses CD-HIT as the main OTU picker (de novo).  Adjust similarity threshold in your parameter file.  
+chained_workflow-openref.sh: Uses the pick_open_reference_otus.py script as the main OTU picker (open reference, UCLUST).  Adjust similarity threshold, and any other UCLUST-specific options in your parameter file.  
+chained_workflow-custom_openref.sh: Uses BLAST for the closed reference step and CD-HIT for the de novo step (open reference).  Adjust similarity threshold in your parameter file.  
+**[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):** Main OTU picking with Swarm (de novo).  Adjust swarm resolution in your parameter file.  
+
 ## # QIIME core analyses workflows:
 cdiv_for_normalized_tables.sh  
 cdiv_for_nonnormalized_tables.sh  
