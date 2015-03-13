@@ -1,2 +1,2 @@
-biomtotxt.sh
+biomtotxt.sh  
 txttobiom.sh
