@@ -2,10 +2,9 @@
 [biomtotxt.sh](https://github.com/alk224/akutils/wiki/biomtotxt.sh)  
 cdiv_for_normalized_tables.sh  
 cdiv_for_nonnormalized_tables.sh  
-chained_workflow.sh  
-chained_workflow-blast.sh  
-chained_workflow-cdhit.sh  
-chained_workflow-openref.sh  
+[chained_workflow-blast.sh](https://github.com/alk224/akutils/wiki/chained_workflow-blast.sh)  
+[chained_workflow-cdhit.sh](https://github.com/alk224/akutils/wiki/chained_workflow-cdhit.sh)  
+[chained_workflow-openref.sh](https://github.com/alk224/akutils/wiki/chained_workflow-openref.sh)  
 chained_workflow-custom_openref.sh  
 [chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh)  
 [concatenate_fastqs.sh](https://github.com/alk224/akutils/wiki/concatenate_fastqs.sh)  
