@@ -23,7 +23,7 @@ If your system is terribly different from mine (OS mainly), these scripts might 
 **[Single_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Single_indexed_fqjoin_workflow.sh):** Using the excellent utility fastq-join from ea-utils, joins paired end Illumina data with a separate single indexing read.  Output will be two files, rd.fq and idx.fq.  
 **[Dual_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Dual_indexed_fqjoin_workflow.sh):** Same as above, but in case you have two index reads.  Output is still rd.fq and idx.fq.  
 **[strip_primers.sh](https://github.com/alk224/akutils/wiki/strip_primers.sh):** Using ea-utils functions and taking raw fastq files, a list of primer sequences (rev/comp orientation), and a QIIME-formatted mapping file as input (indexes correctly oriented), removes primers or adapters from your sequence files.  
-**strip_primers_parallel.sh:** Parallel implementation of strip_primers.sh, but is not leaving the read files in phase with the index file.  Still useful for genomic data sets if the samples are already demultiplexed.  
+**strip_primers_parallel.sh:** -- does not work correctly.  I will remove soon -- Parallel implementation of strip_primers.sh, but is not leaving the read files in phase with the index file.  Still useful for genomic data sets if the samples are already demultiplexed.  
 **primers.16S.ITS.fa:** List of 16S and ITS2 primers in nondegenerate, fasta format for use with sequencing runs generated at NAU EnGGen facility.  Pass this in to strip_primers.sh.  
 
 
