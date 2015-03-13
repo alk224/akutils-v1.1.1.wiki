@@ -11,9 +11,9 @@ chained_workflow-swarm.sh
 [concatenate_fastqs.sh](https://github.com/alk224/akutils/wiki/concatenate_fastqs.sh)  
 db_format.sh  
 [Dual_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Dual_indexed_fqjoin_workflow.sh)  
-[ITSx_parallel.sh](https://github.com/alk224/akutils/wiki/ITSx_parallel.sh)
+[ITSx_parallel.sh](https://github.com/alk224/akutils/wiki/ITSx_parallel.sh)  
 mapcats.sh  
-[PhiX_filtering_workflow.sh](https://github.com/alk224/akutils/wiki/Home/PhiX_filtering_workflow.sh)
+[PhiX_filtering_workflow.sh](https://github.com/alk224/akutils/wiki/Home/PhiX_filtering_workflow.sh)  
 [Single_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Single_indexed_fqjoin_workflow.sh)  
-[strip_primers.sh](https://github.com/alk224/akutils/wiki/strip_primers.sh)
-[txtttobiom.sh](https://github.com/alk224/akutils/wiki/txttobiom.sh)
+[strip_primers.sh](https://github.com/alk224/akutils/wiki/strip_primers.sh)  
+[txtttobiom.sh](https://github.com/alk224/akutils/wiki/txttobiom.sh)  
