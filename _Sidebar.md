@@ -1,4 +1,7 @@
 [akutils_config_utility.sh](https://github.com/alk224/akutils/wiki/akutils_config_utility.sh)  
 [biomtotxt.sh](https://github.com/alk224/akutils/wiki/biomtotxt.sh)  
 [concatenate_fastqs.sh](https://github.com/alk224/akutils/wiki/concatenate_fastqs.sh)  
+[Dual_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Dual_indexed_fqjoin_workflow.sh)  
+[Single_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Single_indexed_fqjoin_workflow.sh)  
+[strip_primers.sh](https://github.com/alk224/akutils/wiki/strip_primers.sh)
 [txtttobiom.sh](https://github.com/alk224/akutils/wiki/txttobiom.sh)
