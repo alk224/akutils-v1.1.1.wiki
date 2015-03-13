@@ -8,7 +8,7 @@ My system that everything has been tested on:
 
 Hardware: 2012 MacPro, dual 6-core Intel Xeon E5645 @ 2.4GHz with hyperthreading, 64GB RAM, 3TB internal RAID1, 22TB external hybrid RAID.
 OS: Ubuntu Linux 14.04LTS 64bit.
-Software: QIIME 1.8.0-dev and many useful accessories...
+Software: QIIME 1.9.0 and many useful accessories...
 
 If your system is terribly different from mine (OS mainly), these scripts might not work very well for you.  If they do work, it is probably worthwhile to do a fresh git pull command about once a week as I am regularly tweaking these scripts to be more efficient, provide more meaningful output, and to stay functional as various dependencies change.
 
