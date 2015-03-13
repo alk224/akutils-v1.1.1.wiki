@@ -16,3 +16,5 @@ db_format.sh
 [Single_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Single_indexed_fqjoin_workflow.sh)  
 [strip_primers.sh](https://github.com/alk224/akutils/wiki/strip_primers.sh)  
 [txtttobiom.sh](https://github.com/alk224/akutils/wiki/txttobiom.sh)  
+
+[Workflow example](https://github.com/alk224/akutils/wiki/Workflow-example)
