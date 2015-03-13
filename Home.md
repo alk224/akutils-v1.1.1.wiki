@@ -48,12 +48,12 @@ All OTU picking workflows take input read files (must be named rd.fq and idx.fq)
 **[chained_workflow-blast.sh](https://github.com/alk224/akutils/wiki/chained_workflow-blast.sh):** Uses BLAST as the main OTU picker (closed reference).  Adjust similarity threshold in your parameter file.  
 **[chained_workflow-cdhit.sh](https://github.com/alk224/akutils/wiki/chained_workflow-cdhit.sh):** Uses CD-HIT as the main OTU picker (de novo).  Adjust similarity threshold in your parameter file.  
 **[chained_workflow-openref.sh](https://github.com/alk224/akutils/wiki/chained_workflow-openref.sh):** Uses the pick_open_reference_otus.py script as the main OTU picker (open reference, UCLUST).  Adjust similarity threshold, and any other UCLUST-specific options in your parameter file.  
-**chained_workflow-custom_openref.sh:** Uses BLAST for the closed reference step and CD-HIT for the de novo step (open reference).  Adjust similarity threshold in your parameter file.  
+**[chained_workflow-custom_openref.sh](https://github.com/alk224/akutils/wiki/chained_workflow-custom_openref.sh):** Uses BLAST for the closed reference step and CD-HIT for the de novo step (open reference).  Adjust similarity threshold in your parameter file.  
 **[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):** Main OTU picking with Swarm (de novo).  Adjust swarm resolution in your parameter file.  
 
 ## # QIIME core analyses workflows:
-cdiv_for_normalized_tables.sh  
-cdiv_for_nonnormalized_tables.sh  
+**[cdiv_for_normalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_normalized_tables.sh):** Runs a series of analysis scripts against your normalized OTU table and provides html output.
+[cdiv_for_nonnormalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_nonnormalized_tables.sh)  
 **[mapcats.sh](https://github.com/alk224/akutils/wiki/mapcats.sh):** Lists the category headers for your QIIME-formatted mapping file.  Useful if reviewing categories prior to a cdiv script.
 
 ## # Database handling:
