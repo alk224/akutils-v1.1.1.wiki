@@ -33,13 +33,23 @@ Uses Smalt to filter contaminating PhiX reads from Illumina data.
 Uses the awesome utility ITSx (Bengtsson-Palme et al, 2013) to screen demultiplexed data (in fasta format) for sequences containing legitimate ITS reads for your target organisms.  Also requires [HMMer](http://hmmer.janelia.org/) (see [ITSx website](http://microbiology.se/software/itsx/)) for details.
 
 ## # QIIME OTU picking workflows:
-chained_workflow.sh  
+
+All OTU picking workflows take input read files (must be named rd.fq and idx.fq) and some mapping file (must start with map) and processes the data all the way to filtered and normalized OTU tables.  Includes a preprocessing step using the prefix_suffix picker in QIIME to first collapse (dereplicate) data.  You might want to use a longer prefix length if your data is very high quality, or a shorter length if you have lower quality data.  I typically leave the suffix length set to 0.  All workflows will attempt to pick up where they left off if something breaks.  If something does break, it is a good idea to delete the folder containing output from the last step attempted (see log file) and then reissue the same command.  This saves time and also makes all the workflows compatible so if you want to compare BLAST output to CD-HIT, you can execute the commands in the same folder and the workflow you run second will utilize the same output from the preceding steps which saves both time and disk space.  All of these workflows use BLAST for taxonomy assignment which I know is slower, but it also seems to be far more accurate than the other assigners I have tried.  Use as many cores as you can for taxonomy assignment to speed up this rate-limiting step.  All workflows will also look for a parameter file in your directory so you can modify the OTU picking step.
+
+Workflow steps:
+1) split_libraries_fastq.py
+2) pick_otus.py (prefix_suffix)
+3) pick_otus.py (according to workflow)
+4) parallel_assign_taxonomy_blast.py
+5) make_otu_table.py
+6) filter_observations_by_sample.py (not in QIIME, get it here: https://gist.github.com/adamrp/7591573)
+7) normalize_table.py (CSS mode)
+ 
 chained_workflow-blast.sh  
 chained_workflow-cdhit.sh  
 chained_workflow-openref.sh  
 chained_workflow-custom_openref.sh  
-**[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):**
-
+**[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):** Main OTU picking with Swarm.  Adjust value for d in your parameter file.
 ## # QIIME core analyses workflows:
 cdiv_for_normalized_tables.sh  
 cdiv_for_nonnormalized_tables.sh  
