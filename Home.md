@@ -16,10 +16,10 @@ If your system is terribly different from mine (OS mainly), these scripts might 
 
 ## # Script descriptions:
 
-**akutils_config_utility.sh:** This is the backend for several of these scripts.  Before you do anything, run this script to get all of your references and global settings properly set up.  Some of the references that you set in this utility still don't function, but will probably change at some point.
+**[akutils_config_utility.sh](https://github.com/alk224/akutils/wiki/Home/akutils_config_utility.sh):** This is the backend for several of these scripts.  Before you do anything, run this script to get all of your references and global settings properly set up.  Some of the references that you set in this utility still don't function, but will probably change at some point.
 
 ## # Fastq file handling:
-**concatenate_fastqs.sh:** For two fastq files in phase (reads in the same order), combines the sequences and quality scores, file 1 in front of file 2.  Useful if you want to demultiplex as with single indexes, but you have two index reads.  
+**[concatenate_fastqs.sh](https://github.com/alk224/akutils/wiki/concatenate_fastqs.sh):** For two fastq files in phase (reads in the same order), combines the sequences and quality scores, file 1 in front of file 2.  Useful if you want to demultiplex as with single indexes, but you have two index reads.  
 **Single_indexed_fqjoin_workflow.sh:** Using the excellent utility fastq-join from ea-utils, joins paired end Illumina data with a separate single indexing read.  Output will be two files, rd.fq and idx.fq.  
 **Dual_indexed_fqjoin_workflow.sh:** Same as above, but in case you have two index reads.  Output is still rd.fq and idx.fq.  
 **strip_primers.sh:** Using ea-utils functions and taking raw fastq files, a list of primer sequences (rev/comp orientation), and a QIIME-formatted mapping file as input (indexes correctly oriented), removes primers or adapters from your sequence files.  
