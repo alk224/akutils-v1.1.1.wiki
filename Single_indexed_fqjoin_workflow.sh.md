@@ -2,7 +2,7 @@
 
 Usage (order is important!!):
 
-Single_indexed_fqjoin_workflow.sh <IndexFastq> <Read1Fastq> <Read2Fastq> <IndexLength> <Fastq-join options>
+Single_indexed_fqjoin_workflow.sh IndexFastq Read1Fastq Read2Fastq IndexLength Fastq-join options
 
 Example:
 
