@@ -2,7 +2,7 @@ Dual_indexed_fqjoin_workflow.sh
 
 Usage (order is important!!):
 
-Dual_indexed_fqjoin_workflow.sh  <Index1Fastq> <Index2Fastq> <Read1Fastq> <Read2Fastq> <IndexLength> <Fastq-join options>
+Dual_indexed_fqjoin_workflow.sh  Index1Fastq Index2Fastq Read1Fastq Read2Fastq IndexLength Fastq-join options
 
 Example:
 
