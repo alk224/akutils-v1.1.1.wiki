@@ -33,17 +33,17 @@ Uses Smalt to filter contaminating PhiX reads from Illumina data.
 Uses the awesome utility ITSx (Bengtsson-Palme et al, 2013) to screen demultiplexed data (in fasta format) for sequences containing legitimate ITS reads for your target organisms.  Also requires [HMMer](http://hmmer.janelia.org/) (see [ITSx website](http://microbiology.se/software/itsx/)) for details.
 
 ## # QIIME OTU picking workflows:
-chained_workflow.sh
-chained_workflow-blast.sh
-chained_workflow-cdhit.sh
-chained_workflow-openref.sh
-chained_workflow-custom_openref.sh
+chained_workflow.sh  
+chained_workflow-blast.sh  
+chained_workflow-cdhit.sh  
+chained_workflow-openref.sh  
+chained_workflow-custom_openref.sh  
 **[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):**
 
 ## # QIIME core analyses workflows:
-cdiv_for_normalized_tables.sh
-cdiv_for_nonnormalized_tables.sh
-mapcats.sh
+cdiv_for_normalized_tables.sh  
+cdiv_for_nonnormalized_tables.sh  
+mapcats.sh  
 
 ## # Database handling:
-db_format.sh
+db_format.sh  
