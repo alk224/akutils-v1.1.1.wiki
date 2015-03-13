@@ -43,7 +43,7 @@ chained_workflow-custom_openref.sh
 ## # QIIME core analyses workflows:
 cdiv_for_normalized_tables.sh  
 cdiv_for_nonnormalized_tables.sh  
-mapcats.sh  
+**[mapcats.sh](https://github.com/alk224/akutils/wiki/mapcats.sh):**  
 
 ## # Database handling:
 db_format.sh  
