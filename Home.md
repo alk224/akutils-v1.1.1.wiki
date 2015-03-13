@@ -38,7 +38,7 @@ chained_workflow-blast.sh
 chained_workflow-cdhit.sh
 chained_workflow-openref.sh
 chained_workflow-custom_openref.sh
-chained_workflow-swarm.sh
+**[chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh):**
 
 ## # QIIME core analyses workflows:
 cdiv_for_normalized_tables.sh
