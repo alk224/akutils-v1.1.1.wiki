@@ -1,4 +1,4 @@
-Dual_indexed_fqjoin_workflow.sh
+### **Dual_indexed_fqjoin_workflow.sh**
 
 Usage (order is important!!):
 
