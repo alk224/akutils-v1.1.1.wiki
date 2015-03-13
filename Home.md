@@ -36,7 +36,7 @@ Uses the awesome utility ITSx (Bengtsson-Palme et al, 2013) to screen demultiple
 
 All OTU picking workflows take input read files (must be named rd.fq and idx.fq) and some mapping file (must start with map) and processes the data all the way to filtered and normalized OTU tables.  Includes a preprocessing step using the prefix_suffix picker in QIIME to first collapse (dereplicate) data.  You might want to use a longer prefix length if your data is very high quality, or a shorter length if you have lower quality data.  I typically leave the suffix length set to 0.  All workflows will attempt to pick up where they left off if something breaks.  If something does break, it is a good idea to delete the folder containing output from the last step attempted (see log file) and then reissue the same command.  This saves time and also makes all the workflows compatible so if you want to compare BLAST output to CD-HIT, you can execute the commands in the same folder and the workflow you run second will utilize the same output from the preceding steps which saves both time and disk space.  All of these workflows use BLAST for taxonomy assignment which I know is slower, but it also seems to be far more accurate than the other assigners I have tried.  Use as many cores as you can for taxonomy assignment to speed up this rate-limiting step.  All workflows will also look for a parameter file in your directory so you can modify the OTU picking step.
 
-Workflow steps:  
+**Workflow steps:**  
 1) split_libraries_fastq.py  
 2) pick_otus.py (prefix_suffix)  
 3) pick_otus.py (according to workflow)  
