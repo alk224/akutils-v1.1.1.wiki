@@ -25,7 +25,25 @@ If your system is terribly different from mine (OS mainly), these scripts might 
 **[strip_primers.sh](https://github.com/alk224/akutils/wiki/strip_primers.sh):** Using ea-utils functions and taking raw fastq files, a list of primer sequences (rev/comp orientation), and a QIIME-formatted mapping file as input (indexes correctly oriented), removes primers or adapters from your sequence files.  
 **strip_primers_parallel.sh:** -- does not work correctly.  I will remove soon -- Parallel implementation of strip_primers.sh, but is not leaving the read files in phase with the index file.  Still useful for genomic data sets if the samples are already demultiplexed.  
 **primers.16S.ITS.fa:** List of 16S and ITS2 primers in nondegenerate, fasta format for use with sequencing runs generated at NAU EnGGen facility.  Pass this in to strip_primers.sh.  
-**[ITSx_parallel.sh](https://github.com/alk224/akutils/wiki/ITSx_parallel.sh):**
-Uses the awesome utility ITSx (Bengtsson-Palme et al, 2013) to screen demultiplexed data (in fasta format) for sequences containing legitimate ITS reads for your target organisms.  Also requires [HMMer](http://hmmer.janelia.org/) (see [ITSx website](http://microbiology.se/software/itsx/)) for details.
 **[PhiX_filtering_workflow.sh](https://github.com/alk224/akutils/wiki/Home/PhiX_filtering_workflow.sh):**
 Uses Smalt to filter contaminating PhiX reads from Illumina data.
+
+## # ITS sequence analysis:
+**[ITSx_parallel.sh](https://github.com/alk224/akutils/wiki/ITSx_parallel.sh):**
+Uses the awesome utility ITSx (Bengtsson-Palme et al, 2013) to screen demultiplexed data (in fasta format) for sequences containing legitimate ITS reads for your target organisms.  Also requires [HMMer](http://hmmer.janelia.org/) (see [ITSx website](http://microbiology.se/software/itsx/)) for details.
+
+## # QIIME OTU picking workflows:
+chained_workflow.sh
+chained_workflow-blast.sh
+chained_workflow-cdhit.sh
+chained_workflow-openref.sh
+chained_workflow-custom_openref.sh
+chained_workflow-swarm.sh
+
+## # QIIME core analyses workflows:
+cdiv_for_normalized_tables.sh
+cdiv_for_nonnormalized_tables.sh
+mapcats.sh
+
+## # Database handling:
+db_format.sh
