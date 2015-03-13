@@ -1,4 +1,3 @@
-### **chained_workflow-swarm.sh**
 
 Usage (order is important!!):
 
