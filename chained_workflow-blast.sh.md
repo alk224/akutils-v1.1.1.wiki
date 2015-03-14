@@ -12,7 +12,7 @@ Performs the following scripts from QIIME (in this order):
 **2a)** identify_chimeric_seqs.py (16S mode only, uses usearch61 union method)  
 **2b)** ITSx_parallel.sh (ITS mode only, not in QIIME)  
 **3)** pick_otus.py (prefix_suffix picker - set values with akutils_config_utility.sh)  
-**4)** pick_otus.py (blast picker - closed reference)  
+**4)** pick_otus.py (blast picker - closed reference - set similarity in parameter file)  
 **5)** pick_rep_set.py  
 **6)** parallel_assign_taxonomy_blast.sh  
 **7)** make_otu_table.py  
