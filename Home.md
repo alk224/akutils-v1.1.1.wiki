@@ -38,8 +38,8 @@ All OTU picking workflows take input read files (must be named rd.fq and idx.fq)
 
 **Workflow steps:**  
 **1)** split_libraries_fastq.py  
-**2a)** identify_chimeric_seqs.py (16S mode only, uses usearch61 union method)
-**2b)** ITSx_parallel.sh (ITS mode only, not in QIIME)
+**2a)** identify_chimeric_seqs.py (16S mode only, uses usearch61 union method)  
+**2b)** ITSx_parallel.sh (ITS mode only, not in QIIME)  
 **3)** pick_otus.py (dereplication by prefix_suffix)  
 **4)** pick_otus.py (method according to workflow)  
 **5)** parallel_assign_taxonomy_blast.py  
