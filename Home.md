@@ -38,12 +38,14 @@ All OTU picking workflows take input read files (must be named rd.fq and idx.fq)
 
 **Workflow steps:**  
 **1)** split_libraries_fastq.py  
-**2)** pick_otus.py (prefix_suffix)  
-**3)** pick_otus.py (according to workflow)  
-**4)** parallel_assign_taxonomy_blast.py  
-**5)** make_otu_table.py  
-**6)** filter_observations_by_sample.py (not in QIIME, get it here: https://gist.github.com/adamrp/7591573)  
-**7)** normalize_table.py (CSS mode)  
+**2a)** identify_chimeric_seqs.py (16S mode only, uses usearch61 union method)
+**2b)** ITSx_parallel.sh (ITS mode only, not in QIIME)
+**3)** pick_otus.py (dereplication by prefix_suffix)  
+**4)** pick_otus.py (method according to workflow)  
+**5)** parallel_assign_taxonomy_blast.py  
+**6)** make_otu_table.py  
+**7)** filter_observations_by_sample.py (not in QIIME, get it here: https://gist.github.com/adamrp/7591573)  
+**8)** normalize_table.py (CSS mode)  
  
 **[chained_workflow-blast.sh](https://github.com/alk224/akutils/wiki/chained_workflow-blast.sh):** Uses BLAST as the main OTU picker (closed reference).  Adjust similarity threshold in your parameter file.  
 **[chained_workflow-cdhit.sh](https://github.com/alk224/akutils/wiki/chained_workflow-cdhit.sh):** Uses CD-HIT as the main OTU picker (de novo).  Adjust similarity threshold in your parameter file.  
