@@ -1,9 +1,7 @@
 [AKUTILS WIKI HOME](https://github.com/alk224/akutils/wiki)  
 [Workflow example](https://github.com/alk224/akutils/wiki/Workflow-example)  
-
 ***
-
-**Script pages**  
+**Script pages:**  
 [akutils_config_utility.sh](https://github.com/alk224/akutils/wiki/akutils_config_utility.sh)  
 [biomtotxt.sh](https://github.com/alk224/akutils/wiki/biomtotxt.sh)  
 [cdiv_for_normalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_normalized_tables.sh)  
