@@ -10,6 +10,8 @@ Hardware: 2012 MacPro, dual 6-core Intel Xeon E5645 @ 2.4GHz with hyperthreading
 OS: Ubuntu Linux 14.04LTS 64bit.
 Software: QIIME 1.9.0 and many useful accessories...
 
+I also try to test most scripts on the monsoon compute cluster at NAU which runs Centos 6.6.
+
 If your system is terribly different from mine (OS mainly), these scripts might not work very well for you.  If they do work, it is probably worthwhile to do a fresh git pull command about once a week as I am regularly tweaking these scripts to be more efficient, provide more meaningful output, and to stay functional as various dependencies change.
 
 ***
