@@ -32,7 +32,7 @@ Uses Smalt to filter contaminating PhiX reads from Illumina data.
 
 ## # ITS sequence analysis:
 **[ITSx_parallel.sh](https://github.com/alk224/akutils/wiki/ITSx_parallel.sh):**
-Uses the awesome utility ITSx (Bengtsson-Palme et al, 2013) to screen demultiplexed data (in fasta format) for sequences containing legitimate ITS reads for your target organisms.  Also requires [HMMer](http://hmmer.janelia.org/) (see [ITSx website](http://microbiology.se/software/itsx/)) for details.
+Uses the awesome utility ITSx (Bengtsson-Palme et al, 2013) to screen demultiplexed data (in fasta format) for sequences containing legitimate ITS reads for your target organisms.  Also requires [HMMer](http://hmmer.janelia.org/) (see [ITSx website](http://microbiology.se/software/itsx/) for details).
 
 ## # QIIME OTU picking workflows:
 
