@@ -12,7 +12,7 @@
 [chained_workflow-custom_openref.sh](https://github.com/alk224/akutils/wiki/chained_workflow-custom_openref.sh)  
 [chained_workflow-swarm.sh](https://github.com/alk224/akutils/wiki/chained_workflow-swarm.sh)  
 [concatenate_fastqs.sh](https://github.com/alk224/akutils/wiki/concatenate_fastqs.sh)  
-db_format.sh  
+[db_format.sh](https://github.com/alk224/akutils/wiki/db_format.sh)
 [Dual_indexed_fqjoin_workflow.sh](https://github.com/alk224/akutils/wiki/Dual_indexed_fqjoin_workflow.sh)  
 [ITSx_parallel.sh](https://github.com/alk224/akutils/wiki/ITSx_parallel.sh)  
 [mapcats.sh](https://github.com/alk224/akutils/wiki/mapcats.sh)  
