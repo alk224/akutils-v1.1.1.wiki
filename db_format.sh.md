@@ -4,6 +4,6 @@ Takes a QIIME-formatted reference database (fasta sequences, taxonomy and tree f
 
 Usage:
 
-db_format.sh <input_fasta> <input_taxonomy> <input_primers> <read_length> <output_directory> <input_phylogeny>
+db_format.sh input_fasta input_taxonomy input_primers read_length output_directory input_phylogeny
 
 		<input_phylogeny> is optional!!
