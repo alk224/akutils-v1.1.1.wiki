@@ -2,7 +2,8 @@
 One command to summarize an entire folder of biom tables.
 
 Usage:
-biom-summarize_folder.sh <folder path>
+
+    biom-summarize_folder.sh (folder_path)
 
 For a given input folder, this script will attempt to summarize all
 biom-formatted OTU tables (extension .biom) contained therein.  Output
