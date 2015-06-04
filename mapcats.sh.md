@@ -1,7 +1,7 @@
 
 List metadata categories from a QIIME-formatted mapping file
 
-Usage:
+**Usage:**
 
     mapcats.sh (mappingfile)
 
