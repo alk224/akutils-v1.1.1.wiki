@@ -1,7 +1,7 @@
 
 One command to summarize an entire folder of biom tables.
 
-Usage:
+**Usage:**
 
     biom-summarize_folder.sh (folder_path)
 
