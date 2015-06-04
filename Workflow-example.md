@@ -14,7 +14,7 @@ Once you get comfortable, processing a MiSeq run worth of data is pretty straigh
 
 **7)** Once everything is in place, you can run your job.  For instance, for 16S with chimera filtering, use:
 
-chained_workflow-swarm.sh ./ 16S
+    otu_picking_workflow.sh ./ 16S
 
 If you are doing ITS analysis, run the "ITS" mode instead to perform ITSx searches prior to OTU picking.  If you wish to avoid either chimera filtering or ITSx, run mode "other" (Note: chimera filtering for ITS will be implemented in the future, but will use vsearch rather than usearch).  The output from this script should be a fully filtered OTU table unless you need to inspect any samples, remove/combine replicates, or discard control samples.  The outputs you are looking for will be in the otu directory named for the workflow that you choose (eg, swarm_otus), and will be called n2_table_hdf5.biom and n2_table_CSS.biom.  There should also be corresponding .summary files.  Inspect these prior to running diversity analysis scripts.  If you are missing the CSS-normalized table, there may have been a minor issue with your output such as low read depth or something.  You may need to generate the normalized data manually from the raw_table.biom.
 
