@@ -2,9 +2,9 @@
 Process an OTU table through various diversity analyses.
 
 Usage (order is important!!):
-cdiv_for_nonnormalized_tables.sh <otu_table> <output_dir> <mapping_file> <comma_separated_categories> <rarefaction_depth> <processors_to_use> <tree_file>
+     cdiv_for_nonnormalized_tables.sh <otu_table> <output_dir> <mapping_file> <comma_separated_categories> <rarefaction_depth> <processors_to_use> <tree_file>
 
-        <tree_file> is optional.  Analysis will be nonphylogenetic
+<tree_file> is optional.  Analysis will be nonphylogenetic
         if no tree file is supplied.
 
 Example:
