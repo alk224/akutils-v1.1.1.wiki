@@ -1,11 +1,11 @@
 
 Interactive utility to setup akutils configuration options.
 
-Usage:
+**Usage:**
 
     akutils_config_utility.sh
 
-Read existing values for akutils config file:
+**Read existing values for akutils config file:**
 
     akutils_config_utility.sh read
 
@@ -21,4 +21,3 @@ present when you execute a workflow, will override the global settings.
 Choose "rebuild" if you want to reenter all values.  Rebuilding is
 only really necessary if you have updated akutils and configurable
 options have changed.
-
