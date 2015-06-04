@@ -1,5 +1,5 @@
 
-Usage (order is important!!!):
+Usage (order is important):
 
     otu_picking_workflow.sh (target_directory) (mode)
 
