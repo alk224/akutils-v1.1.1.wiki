@@ -1,7 +1,7 @@
 
 Remove primer sequences from your amplicon reads
 
-Usage (order is important):
+**Usage (order is important):**
 
 strip_primers.sh (rev/comp_primers) (read1) (read2) (index1) (index2)
 
