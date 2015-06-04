@@ -1,4 +1,6 @@
 
+Pick OTUs, assign taxonomy and make OTU tables
+
 **Usage (order is important):**
 
     otu_picking_workflow.sh (target_directory) (mode)
