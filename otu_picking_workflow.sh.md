@@ -78,6 +78,7 @@ picking parameters:
     pick_otus:max_rejects 500
 
 Output:
+
 Filtered OTU tables will be found in the OTU table directory within the
 OTU picking directory.  For example:
 
