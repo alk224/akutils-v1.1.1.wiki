@@ -1,7 +1,7 @@
 
 Join paired end data with dual indexing
 
-Usage (order is important!!):
+**Usage (order is important):**
 
     Dual_indexed_fqjoin_workflow.sh (Index1Fastq) (Index2Fastq) (Read1Fastq) (Read2Fastq) (IndexLength) (Fastq-join options)
 
@@ -15,7 +15,7 @@ The index will be a concatenation of the two index reads such that the
 resulting sequence will be:
         (index1seq)(index2seq)
 
-Example:
+**Example:**
 
     Dual_indexed_fqjoin_workflow.sh index1.fq index2.fq read1.fq read2.fq 16 -m 30 -p 10
 
