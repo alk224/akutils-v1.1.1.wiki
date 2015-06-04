@@ -1,7 +1,7 @@
 
 Format a database for a specific primer.
 
-Usage (order is important!!):
+**Usage (order is important):**
 
     db_format.sh (input_fasta) (input_taxonomy) (input_primers) (read_length) (output_directory) (input_phylogeny)
 
@@ -11,6 +11,7 @@ This script will take an input reference fasta, an associated taxonomy
 file already formatted for use with QIIME, and a pair of primers
 (degenerate OK) and produces three pairs of fasta and taxonomy files as
 outputs:
+
         1) read1 (for use with read 1 only)
         2) read2 (for use with read 2 only)
         3) full amplicon (for use with joined data)
@@ -19,19 +20,20 @@ If a phylogeny is supplied (tree file), an associated tree will be
 filtered for each pair of taxonomy and fasta files.
 
 
-<input_primers> must be formatted for Primer Prospector and contain no
+(input_primers) must be formatted for Primer Prospector and contain no
 more than two primers.
+
         example:
         515f    GTGCCAGCMGCCGCGGTAA
         806r    GGACTACHVGGGTWTCTAAT
 
-Notes: Primer suffixes (f and r) are essential.  Primer sequences are
+**Notes:** Primer suffixes (f and r) are essential.  Primer sequences are
 supplied 5->3 prime.  Database fasta must be correctly oriented with
 respect to primer direction. Input files can have only ONE "."
 character immediately preceeding the file extension or this workflow
 will fail.
 
-Example:
+**Example:**
 
     db_format.sh greengenes_97repset.fasta greengenes_97tax.txt 515-806.txt 150 16S_v4_db
 
