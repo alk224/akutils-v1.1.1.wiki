@@ -1,7 +1,7 @@
 
 Join paired end data with single indexing
 
-Usage (order is important):
+**Usage (order is important):**
 
     Single_indexed_fqjoin_workflow.sh (IndexFastq) (Read1Fastq) (Read2Fastq) (IndexLength) (Fastq-join options)
 
@@ -12,7 +12,7 @@ applications (e.g. as inputs to QIIME).
 
 Output will be 2 files, an index file (idx.fq) and a read file (rd.fq).
 
-Example:
+**Example:**
 
     Single_indexed_fqjoin_workflow.sh index1.fq read1.fq read2.fq 12 -m 30 -p 10
 
