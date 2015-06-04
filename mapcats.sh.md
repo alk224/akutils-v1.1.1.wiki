@@ -1,5 +1,10 @@
+
+List metadata categories from a QIIME-formatted mapping file
+
 Usage:
 
-mapcats.sh <mappingfile>
+    mapcats.sh (mappingfile)
 
-Lists the column headers from a QIIME-formatted mapping file.  Useful if you are about to run a core-diversity script and need to review (or copy-and-paste) category names.
+This script reads a QIIME-formatted mapping file and returns the names
+of metadata categories.  This can be useful if preparing to run
+diversity analyses.
