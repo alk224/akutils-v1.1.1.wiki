@@ -14,7 +14,7 @@ issuing:
 
     akutils_config_utility.sh
 
-Example:
+**Example:**
 
     otu_picking_workflow.sh ./ 16S
 
