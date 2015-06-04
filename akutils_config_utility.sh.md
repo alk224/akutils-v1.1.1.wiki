@@ -1,9 +1,23 @@
 ### **akutils_config_utility.sh**  
 
-Used to configure some of the akutils scripts.  Not all of the fields are functional at this time.  I will likely remove many of the fields soon as I don't see their need anymore.  For now if you wish to rebuild your global config file, the best way is to delete the existing one and then run the akutils_config_utility.sh.  To facilitate this I also will add a "rebuild" option to the utility but for now just run (from within your akutils directory):  
-rm akutils_resources/akutils.global.config  
+Interactive utility to setup akutils configuration options.
 
 Usage:
-
 akutils_config_utility.sh
+
+Read existing values for akutils config file:
+akutils_config_utility.sh read
+
+        -- If there is a local config file present, this will list the
+        values in that file.  If not, it will list the values in the
+        global config file.
+
+It is necessary to run this script prior to running any akutils
+workflows.  If you choose the "global" option, you will set up or modify
+the default values for akutils.  If you select "local," you will
+produce or modify a config file in your existing directory which if
+present when you execute a workflow, will override the global settings.
+Choose "rebuild" if you want to reenter all values.  Rebuilding is
+only really necessary if you have updated akutils and configurable
+options have changed.
 
