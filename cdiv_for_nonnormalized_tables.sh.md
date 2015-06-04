@@ -19,6 +19,7 @@ phylogeny.tre.  Diversity will be assessed at a rarefied depth of 1000
 reads.  Output will be in a subdirectory called core_div.
 
 **Phylogenetic metrics:** unweighted_unifrac, weighted_unifrac
+
 **Nonphylogenetic metrics:** bray_curtis, binary_chord, chord, hellinger,
 kulczynski
 
