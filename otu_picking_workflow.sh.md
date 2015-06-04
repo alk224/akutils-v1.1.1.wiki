@@ -1,5 +1,5 @@
 
-Usage (order is important):
+**Usage (order is important):**
 
     otu_picking_workflow.sh (target_directory) (mode)
 
@@ -24,14 +24,15 @@ are met, the workflow will skip all steps that have already been
 processed.  If it crashes and then you restart it, it won't try to
 reprocess the steps that are already completed.
 
-Order of processing attempts:
+**Order of processing attempts:**
+
 Checks for (input_folder)/split_libraries/seqs.fna.  If present, moves
 forward to chimera filter or OTU picking.  If absent, checks for fastq
 files in execution directory to process (as idx.fq and rd.fq). Requires
 a single mapping file be present (any file in the execution directory
 that begins with "map").
 
-Workflow details:
+**Workflow details:**
 
         1) Split libraries (set -q in config)
         2) Chimera filtering with vsearch (16S or ITS only)
@@ -41,11 +42,13 @@ Workflow details:
         6) Taxonomy assignment (choose method and threads in config)
         7) Make, filter, and summarize OTU tables
 
-Mapping file:
+**Mapping file:**
+
 Mapping files are formatted for QIIME.  Index sequences contained
 therein must be in the CORRECT orientation.
 
-Parameters file:
+**Parameters file:**
+
 Only certain parameters can be addressed via akutils.  These include OTU
 percent similarity threshold (or resolution for swarm), max_accepts and
 max_rejects for UCLUST picking (openref OTU picker).  The parameters
@@ -77,7 +80,7 @@ picking parameters:
     pick_otus:max_accepts 20
     pick_otus:max_rejects 500
 
-Output:
+**Output:**
 
 Filtered OTU tables will be found in the OTU table directory within the
 OTU picking directory.  For example:
@@ -104,7 +107,7 @@ Requires the following dependencies to run all steps:
         2) vsearch (https://github.com/torognes/vsearch)
         3) ITSx
 
-Citations:
+**Citations:**
 
 QIIME:
 Caporaso, J., Kuczynski, J., & Stombaugh, J. (2010).  QIIME allows
