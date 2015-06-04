@@ -13,7 +13,7 @@ certain applications (e.g., as inputs to QIIME).
 Output will be 2 files, an index file (idx.fq) and a read file (rd.fq).
 The index will be a concatenation of the two index reads such that the
 resulting sequence will be:
-        <index1seq><index2seq>
+        (index1seq)(index2seq)
 
 Example:
 
@@ -25,6 +25,7 @@ and it is calling options to the fastq-join command as -m 30 (minimum
 overlap of 30 bases) and -p 10 (10 percent allowable mismatch).
 
 Requires the following dependencies to run:
+
         1) ea-utils (https://code.google.com/p/ea-utils/)
         2) Fastx toolkit (http://hannonlab.cshl.edu/fastx_toolkit/)
 
