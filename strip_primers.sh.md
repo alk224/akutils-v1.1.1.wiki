@@ -16,16 +16,16 @@ processing of amplicon data).
 
 Rev/comp primers fasta file should contain somthing like this:
 
-        >515F-1
-        TTACCGCGGCTGCTGGCAC
-        >515F-2
-        TTACCGCGGCGGCTGGCAC
-        >806R-1
-        ATTAGATACCCTTGTAGTCC
-        >806R-2
-        ATTAGAAACCCTTGTAGTCC
-        >806R-3
-        ATTAGATACCCCTGTAGTCC
+>515F-1
+TTACCGCGGCTGCTGGCAC
+>515F-2
+TTACCGCGGCGGCTGGCAC
+>806R-1
+ATTAGATACCCTTGTAGTCC
+>806R-2
+ATTAGAAACCCTTGTAGTCC
+>806R-3
+ATTAGATACCCCTGTAGTCC
 
 Requires the following dependencies to run:
 
