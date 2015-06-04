@@ -1,4 +1,3 @@
-### **akutils_config_utility.sh**  
 
 Interactive utility to setup akutils configuration options.
 
