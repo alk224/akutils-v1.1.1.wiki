@@ -2,10 +2,12 @@
 Interactive utility to setup akutils configuration options.
 
 Usage:
-akutils_config_utility.sh
+
+    akutils_config_utility.sh
 
 Read existing values for akutils config file:
-akutils_config_utility.sh read
+
+    akutils_config_utility.sh read
 
         -- If there is a local config file present, this will list the
         values in that file.  If not, it will list the values in the
