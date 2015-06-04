@@ -14,18 +14,18 @@ sequence reads which is important if you need to pass an associated
 index file against them next for demultiplexing purposes (eg for QIIME
 processing of amplicon data).
 
-Rev/comp primers fasta file should contain somthing like this:
+Rev/comp primers fasta file should contain something like this (with no indents):
 
->515F-1
-TTACCGCGGCTGCTGGCAC
->515F-2
-TTACCGCGGCGGCTGGCAC
->806R-1
-ATTAGATACCCTTGTAGTCC
->806R-2
-ATTAGAAACCCTTGTAGTCC
->806R-3
-ATTAGATACCCCTGTAGTCC
+     >515F-1
+     TTACCGCGGCTGCTGGCAC
+     >515F-2
+     TTACCGCGGCGGCTGGCAC
+     >806R-1
+     ATTAGATACCCTTGTAGTCC
+     >806R-2
+     ATTAGAAACCCTTGTAGTCC
+     >806R-3
+     ATTAGATACCCCTGTAGTCC
 
 Requires the following dependencies to run:
 
