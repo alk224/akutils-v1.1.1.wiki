@@ -1,14 +1,38 @@
-### **strip_primers.sh**
 
-Usage (order is important!):
+Remove primer sequences from your amplicon reads
 
-strip_primers.sh rev/comp_primers read1 read2 index1 index2
+Usage (order is important):
 
-index2 is optional.
-   
+strip_primers.sh (rev/comp_primers) (read1) (read2) (index1) (index2)
+
+        (index2) is optional.
+
 Resulting files will be output to a subdirectory called fastq-mcf_out.
 
-For some reason (not sure yet), the original version of this script will sometimes produce output with a small proportion of empty fastq records (no sequence where there should be).  I updated the script to produce a subsequent set of files containing "noempties" in the file name, and the script will output how many empty records it removes.
+This script trims primers from input fastqs without removing any
+sequence reads which is important if you need to pass an associated
+index file against them next for demultiplexing purposes (eg for QIIME
+processing of amplicon data).
 
+Rev/comp primers fasta file should contain somthing like this:
 
-Erik Aronesty (2011). ea-utils : "Command-line tools for processing biological sequencing data"; http://code.google.com/p/ea-utils
+        >515F-1
+        TTACCGCGGCTGCTGGCAC
+        >515F-2
+        TTACCGCGGCGGCTGGCAC
+        >806R-1
+        ATTAGATACCCTTGTAGTCC
+        >806R-2
+        ATTAGAAACCCTTGTAGTCC
+        >806R-3
+        ATTAGATACCCCTGTAGTCC
+
+Requires the following dependencies to run:
+
+        1) ea-utils (https://code.google.com/p/ea-utils/)
+        2) Fastx toolkit (http://hannonlab.cshl.edu/fastx_toolkit/)
+
+Citing ea-utils:
+
+Erik Aronesty (2011). ea-utils: Command-line tools for processing
+biological sequencing data; http://code.google.com/p/ea-utils
