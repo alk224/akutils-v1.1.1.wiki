@@ -1,34 +1,45 @@
 
+Process an OTU table through various diversity analyses.
+
 Usage (order is important!!):
+cdiv_for_nonnormalized_tables.sh <otu_table> <output_dir> <mapping_file> <comma_separated_categories> <rarefaction_depth> <processors_to_use> <tree_file>
 
-cdiv_for_nonnormalized_tables.sh otu_table output_dir mapping_file comma_separated_categories rarefaction_depth processors_to_use tree_file
+        <tree_file> is optional.  Analysis will be nonphylogenetic
+        if no tree file is supplied.
 
-tree_file is optional.  Analysis will be nonphylogenetic if no tree file is supplied.
+Example:
+cdiv_for_nonnormalized_tables.sh OTU_table.biom core_div map.txt Site,Date 1000 12 phylogeny.tre
 
-For analysis of a normalized table (eg, CSS or DESeq2).  If something fails, try restarting the script and it may complete after skipping the problem step which will give you output so you can inspect your data and troubleshoot later.  Runs a series of scripts on the input normalized table and provides html output.
+Example command will process the table, OTU_table.biom using the mapping
+file, map.txt, and categories Site and Date through the workflow on 12
+cores with phylogenetic and nonphylogenetic metrics against the tree,
+phylogeny.tre.  Diversity will be assessed at a rarefied depth of 1000
+reads.  Output will be in a subdirectory called core_div.
 
-Performs the following scripts from QIIME (in this order):  
-**1)** single_rarefaction.py  
-**2)** parallel_beta_diversity.py  
-**3)** principal_coordinates.py  
-**4)** nmds.py  
-**5)** make_emperor.py  
-**6)** compare_categories.py (permanova and anosim methods on each category)  
-**7)** parallel_multiple_rarefactions.py  
-**8)** parallel_alpha_diversity.py  
-**9)** make_2D_plots.py  
-**10)** collate_alpha.py  
-**11)** make_rarefaction_plots.py  
-**12)** compare_alpha_diversity.py  
-**13)** sort_otu_table.py  
-**14)** summarize_taxa.py  
-**15)** plot_taxa_summary.py (individual samples and for each category)  
-**16)** make_otu_heatmpy.py  
-**17)** make_distance_boxplots.py  
-**18)** group_significance.py  
-**19)** make_emperor.py (biplots)  
-**20)** compare_categories.py (tests for effect of read count)  
-**21)** supervised_learning.py (each cateogry)  
-**22)** plot_rank_abundance.py  
+Phylogenetic metrics: unweighted_unifrac, weighted_unifrac
+Nonphylogenetic metrics: bray_curtis, binary_chord, chord, hellinger,
+kulczynski
+
+It is important that your input table be properly filtered before
+running this workflow, or your output may be of questionable quality.
+Minimal filtering might include removal of low-count samples, singleton
+OTUs, and abundance-based OTU filtering at some level (e.g. 0.005%).
+
+Produces the following outputs:
+Taxonomy plots by sample
+Taxonomy plots by category
+Alpha diversity plots
+Alpha diversity stats
+Beta diversity plots (2D and 3D)
+Beta diversity boxplots
+Beta diersity stats
+One-way permanova by category
+Group significance by category (Kruskal-Wallis and nonparametric T-test)
+        group significance stats are produced for OTU level as well as
+        taxonomy levels 2 through 7.
+3D biplots (with taxonomy)
+OTU heatmaps
+Fasta files containing all sequences for each species designation
+Clustal alignments for sequences for each species designation
 
 Final output will be in the output folder (subdirectory named for input OTU table within specified output folder).  Look for the file called index.html and double-click so it opens in your browser.  Chrome may be needed for full emperor compatibility.
