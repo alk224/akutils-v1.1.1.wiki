@@ -28,14 +28,15 @@ running this workflow, or your output may be of questionable quality.
 Minimal filtering might include removal of low-count samples, singleton
 OTUs, and abundance-based OTU filtering at some level (e.g. 0.005%).
 
-Produces the following outputs:
-Taxonomy plots by sample
-Taxonomy plots by category
-Alpha diversity plots
-Alpha diversity stats
-Beta diversity plots (2D and 3D)
-Beta diversity boxplots
-Beta diersity stats
+**Produces the following outputs:**
+
+    Taxonomy plots by sample
+    Taxonomy plots by category
+    Alpha diversity plots
+    Alpha diversity stats
+    Beta diversity plots (2D and 3D)
+    Beta diversity boxplots
+    Beta diersity stats
 One-way permanova by category
 Group significance by category (Kruskal-Wallis and nonparametric T-test)
         group significance stats are produced for OTU level as well as
