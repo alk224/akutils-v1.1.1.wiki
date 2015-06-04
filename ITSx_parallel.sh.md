@@ -20,6 +20,7 @@ the sequences in a single direction only (saves time if your sequences
 are properly oriented), and preserves the fasta headers.
 
 Requires the following dependencies to run:
+
         1) QIIME 1.9.0 (qiime.org)
         2) HMMer v3+ (http://hmmer.janelia.org/)
         3) ITSx (http://microbiology.se/software/itsx/)
