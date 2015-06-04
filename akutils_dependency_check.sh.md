@@ -1,8 +1,3 @@
-***************************************
-***                                 ***
-***   akutils_dependency_check.sh   ***
-***                                 ***
-***************************************
 
 Test your system for dependencies required for akutils workflows
 
