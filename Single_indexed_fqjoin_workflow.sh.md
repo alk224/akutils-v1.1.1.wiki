@@ -27,5 +27,6 @@ Requires the following dependencies to run:
         2) Fastx toolkit (http://hannonlab.cshl.edu/fastx_toolkit/)
 
 Citing ea-utils:
+
 Erik Aronesty (2011). ea-utils: Command-line tools for processing
 biological sequencing data; http://code.google.com/p/ea-utils
