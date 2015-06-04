@@ -1,7 +1,7 @@
 
 Convert a tab-delimited OTU table to biom format.
 
-Usage:
+**Usage:**
 
     txttobiom.sh (InputOTUtable)
 
