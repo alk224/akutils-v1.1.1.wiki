@@ -2,7 +2,8 @@
 Convert a biom-formatted OTU table to tab-delimited.
 
 Usage:
-biomtotxt.sh <InputBiomTable>
+
+    biomtotxt.sh (InputBiomTable)
 
 This script takes an OTU table produced in QIIME (biom format) and
 returns the same table in tab-delimited format (.txt).  It assumes you
