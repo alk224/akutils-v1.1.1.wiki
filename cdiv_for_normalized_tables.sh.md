@@ -37,13 +37,13 @@ OTUs, and abundance-based OTU filtering at some level (e.g. 0.005%).
     Beta diversity plots (2D and 3D)
     Beta diversity boxplots
     Beta diersity stats
-One-way permanova by category
-Group significance by category (Kruskal-Wallis and nonparametric T-test)
-        group significance stats are produced for OTU level as well as
-        taxonomy levels 2 through 7.
-3D biplots (with taxonomy)
-OTU heatmaps
-Fasta files containing all sequences for each species designation
-Clustal alignments for sequences for each species designation
+    One-way permanova by category
+    Group significance by category (Kruskal-Wallis and nonparametric T-test)
+            group significance stats are produced for OTU level as well as
+            taxonomy levels 2 through 7.
+    3D biplots (with taxonomy)
+    OTU heatmaps
+    Fasta files containing all sequences for each species designation
+    Clustal alignments for sequences for each species designation
 
 Final output will be in the output folder (subdirectory named for input OTU table within specified output folder).  Look for the file called index.html and double-click so it opens in your browser.  Chrome may be needed for full emperor compatibility.
