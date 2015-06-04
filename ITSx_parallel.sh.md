@@ -6,11 +6,11 @@ directory already exists.
 Output will be the name of the sequence file minus the fasta extension
 plus _ITSx_output (e.g. seqs_ITSx_output for the above usage example).
 
-Usage (order is important!!):
+**Usage (order is important):**
 
     ITSx_parallel.sh (InputFasta) (ThreadsToUse) (ITSx options)
 
-Example:
+**Example:**
 
     ITSx_parallel.sh seqs.fna 20 -t F --complement F --preserve T
 
