@@ -1,7 +1,7 @@
 
 Remove PhiX reads from raw sequence files
 
-Usage (order is important):
+**Usage (order is important):**
 
     PhiX_filtering_workflow.sh (output_directory) (mappingfile) (index) (read1) (read2)
 
@@ -32,7 +32,8 @@ by executing the following:
 
         akutils_config_utility.sh
 
-Mapping file:
+**Mapping file:**
+
 This is a mapping file correctly formatted for QIIME. Index sequences
 must be in the CORRECT ORIENTATION!!  If you have a QIIME mapping file
 with reverse complemented indexes (you have to pass
