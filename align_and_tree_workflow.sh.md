@@ -1,7 +1,7 @@
 
 **Usage:**
 
-    align_and_tree_workflow.sh target_directory mode
+    align_and_tree_workflow.sh (target_directory) (mode)
 
         Valid modes are 16S or other (cap sensitive).
         -- 16S will do PyNAST alignment using # threads in config file.
@@ -26,10 +26,11 @@ config file (default), or a local one, if present in the directory this
 script is executed on, will be referenced instead.  Config files can be
 defined with the config utility by issuing:
 
-akutils_config_utility.sh
+    akutils_config_utility.sh
 
 **Example:**
-align_and_tree_workflow.sh swarm_otus_d1/ 16S
+
+    align_and_tree_workflow.sh swarm_otus_d1/ 16S
 
 This example will look for a fasta file called "*_rep_set.fna" residing
 in the target directory (swarm_otus_d1/) align the sequences using
@@ -37,7 +38,8 @@ PyNAST, filter against the lanemask in your config file, and make a tree
 with fasttree.
 
 **Example:**
-align_and_tree_workflow.sh ALL other
+
+    align_and_tree_workflow.sh ALL other
 
 This example will look for a fasta file called "*_rep_set.fna" residing
 in any subdirectory that has "*_otus_*" in the directory name, align the
@@ -46,15 +48,17 @@ tree with fasttree.  It will do this for every otu subdirectory within
 the execution directory.
 
 **Workflow details:**
+
 	1) Alignment (PyNAST or Mafft)
 	2) Filter alignment
 	3) Make phylogeny
 
 **Output:**
+
 Alignments and phylogenies will be found within the target OTU picking
 directory and will be named according to method used.  For example:
 
-swarm_otus_d1/PyNAST_alignment/fasttree_phylogeny.tre
+    swarm_otus_d1/PyNAST_alignment/fasttree_phylogeny.tre
 
 QIIME:
 Caporaso, J., Kuczynski, J., & Stombaugh, J. (2010).  QIIME allows
