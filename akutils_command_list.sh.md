@@ -1,6 +1,6 @@
 
 **Configuration:**  
-akutils_config_utility.sh: set global and local default parameters for workflows  
+[akutils_config_utility.sh](https://github.com/alk224/akutils/wiki/akutils_config_utility.sh): set global and local default parameters for workflows  
 
 **Biom handling:**  
 biomtotxt.sh: convert a biom-formatted OTU table to tab-delimited  
