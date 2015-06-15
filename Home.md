@@ -16,6 +16,6 @@ If your system is terribly different from mine (OS mainly), these scripts might 
 
 For installation instructions, see the [README at the akutils home](https://github.com/alk224/akutils) (scroll down below the file list).
 
-Use the sidebar to navigate through the script pages or use the [akutils_command_list.sh](https://github.com/alk224/akutils/wiki/akutils_command_list.sh) page.
+**Use the sidebar to navigate through the script pages or use the [akutils_command_list.sh](https://github.com/alk224/akutils/wiki/akutils_command_list.sh) page.**
 
 ***
