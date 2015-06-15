@@ -14,7 +14,7 @@ I also try to test scripts on the monsoon compute cluster at NAU which runs Cent
 
 If your system is terribly different from mine (OS mainly), these scripts might not work very well for you.  If they do work, it is probably worthwhile to do a fresh git pull command about once a week as I am regularly tweaking these scripts to be more efficient, provide more meaningful output, and to stay functional as various dependencies change.
 
-For installation instructions, see the [README at the akutils home](https://github.com/alk224/akutils).
+For installation instructions, see the [README at the akutils home](https://github.com/alk224/akutils) (scroll down below the file list).
 
 ***
 
