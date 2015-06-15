@@ -1,14 +1,14 @@
 
 **Usage:**
-align_and_tree_workflow.sh target_directory mode
+    align_and_tree_workflow.sh target_directory mode
 
-	Valid modes are 16S or other (cap sensitive).
-	-- 16S will do PyNAST alignment using # threads in config file.
-	-- other will do Mafft alignment and filter the top 10% entropic
-	sites.
-	-- Target directory must contain file(s) titled (*_rep_set.fna)
-	-- If ALL (caps sensitive) is supplied for target directory,
-	script will operate on all OTU subdirectories (*_otus_*).
+        Valid modes are 16S or other (cap sensitive).
+        -- 16S will do PyNAST alignment using # threads in config file.
+        -- other will do Mafft alignment and filter the top 10% entropic
+        sites.
+        -- Target directory must contain file(s) titled (*_rep_set.fna)
+        -- If ALL (caps sensitive) is supplied for target directory,
+        script will operate on all OTU subdirectories (*_otus_*).
 
 This script takes an input directory and aligns a representative
 sequence set (*_rep_set.fna), filters the alignment, and produces a
