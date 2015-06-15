@@ -41,8 +41,8 @@ with fasttree.
 
     align_and_tree_workflow.sh ALL other
 
-This example will look for a fasta file called "\*_rep_set.fna" residing
-in any subdirectory that has "\*_otus_\*" in the directory name, align the
+This example will look for a fasta file called \"\*_rep_set.fna" residing
+in any subdirectory that has "\*_otus_\*\" in the directory name, align the
 sequences using Mafft, filter the top 10% entropic sites, and make a
 tree with fasttree.  It will do this for every otu subdirectory within
 the execution directory.
