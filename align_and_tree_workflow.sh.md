@@ -58,7 +58,7 @@ the execution directory.
 Alignments and phylogenies will be found within the target OTU picking
 directory and will be named according to method used.  For example:
 
-    swarm_otus_d1/PyNAST_alignment/fasttree_phylogeny.tre
+    swarm_otus_d1/pynast_alignment/fasttree_phylogeny.tre
 
 QIIME:
 Caporaso, J., Kuczynski, J., & Stombaugh, J. (2010).  QIIME allows
