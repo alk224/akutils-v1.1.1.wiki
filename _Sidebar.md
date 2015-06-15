@@ -2,6 +2,7 @@
 [Workflow example](https://github.com/alk224/akutils/wiki/Workflow-example)  
 ***
 **Script pages:**  
+[akutils_command_list.sh](https://github.com/alk224/akutils/wiki/akutils_command_list.sh)  
 [akutils_config_utility.sh](https://github.com/alk224/akutils/wiki/akutils_config_utility.sh)
 [akutils_dependency_check.sh](https://github.com/alk224/akutils/wiki/akutils_dependency_check.sh)
 [align_and_tree_workflow.sh](https://github.com/alk224/akutils/wiki/align_and_tree_workflow.sh)  
