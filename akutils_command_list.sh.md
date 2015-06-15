@@ -23,6 +23,7 @@
 [otu_picking_workflow.sh](https://github.com/alk224/akutils/wiki/otu_picking_workflow.sh): pick OTUs with a choice of OTU pickers and taxonomy assigners  
 
 **Diversity analysis workflows:**  
+[align_and_tree_workflow.sh](https://github.com/alk224/akutils/wiki/align_and_tree_workflow.sh): align sequences and make phylogeny
 [cdiv_for_nonnormalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_nonnormalized_tables.sh): generate plots and stats from a non-normalized OTU table  
 [cdiv_for_normalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_normalized_tables.sh): generate plots and stats from a normalized OTU table  
 
