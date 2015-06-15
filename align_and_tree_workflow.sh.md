@@ -1,5 +1,6 @@
 
 **Usage:**
+
     align_and_tree_workflow.sh target_directory mode
 
         Valid modes are 16S or other (cap sensitive).
