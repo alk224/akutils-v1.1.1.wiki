@@ -4,6 +4,7 @@
 **Script pages:**  
 [akutils_config_utility.sh](https://github.com/alk224/akutils/wiki/akutils_config_utility.sh)
 [akutils_dependency_check.sh](https://github.com/alk224/akutils/wiki/akutils_dependency_check.sh)
+[align_and_tree_workflow.sh](https://github.com/alk224/akutils/wiki/align_and_tree_workflow.sh)
 [biom-summarize_folder.sh](https://github.com/alk224/akutils/wiki/biom-summarize_folder.sh)
 [biomtotxt.sh](https://github.com/alk224/akutils/wiki/biomtotxt.sh)
 [cdiv_for_nonnormalized_tables.sh](https://github.com/alk224/akutils/wiki/cdiv_for_nonnormalized_tables.sh)  
