@@ -95,17 +95,21 @@ It is important to keep the _table_hdf5.biom suffix intact for the purposes of a
 
     normalize_table.py -i 03_filtered_table_hdf5.biom -o 03_filtered_table_CSS.biom
 
-Whether you needed to filter your table or not, run the [cdiv_graphs_and_stats_workflow.sh](https://github.com/alk224/akutils/wiki/cdiv_graphs_and_stats_workflow.sh) script on the "hdf5" table:
+Whether you needed to filter your table or not, run the [cdiv_graphs_and_stats_workflow.sh](https://github.com/alk224/akutils/wiki/cdiv_graphs_and_stats_workflow.sh) script on the "hdf5" table, passing in your mapping file, the categories you want compared, and the number of CPU cores to use:
 
     cdiv_graphs_and_stats_workflow.sh ./swarm_otus_d1/OTU_tables_blast_tax/03_table_hdf5.biom map.txt Site,Date 12
 
 This will create output in ./swarm_otus_d1/OTU_tables_blast_tax/core_diversity/03_table/index.html
 
-Or for the filtered table as above:
+To process the filtered table as above:
 
     cdiv_graphs_and_stats_workflow.sh ./swarm_otus_d1/OTU_tables_blast_tax/03_filtered_table_hdf5.biom map.txt Site,Date 12
 
 Which will create output in This will create output in ./swarm_otus_d1/OTU_tables_blast_tax/core_diversity/03_filtered_table/index.html
+
+If you don't recall all of your mapping file categories (spelling must be exactly correct!), you can get a quick list of them with the [mapcats.sh](https://github.com/alk224/akutils/wiki/mapcats.sh) command:
+
+    mapcats.sh map.txt
 
 If you have generated multiple OTU picking outputs you wish to compare, you can do so for the same filtering method at the same time.  For instance, you can run:
 
