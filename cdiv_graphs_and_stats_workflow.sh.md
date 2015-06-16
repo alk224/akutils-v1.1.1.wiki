@@ -70,4 +70,4 @@ OTUs, and abundance-based OTU filtering at some level (e.g. 0.005%).
     Rank abundance plots
     Supervised learning results (oob, rarefied and normalized data)
 
-Final output will be in the output folder (subdirectory named for input OTU table within specified output folder).  Look for the file called index.html and double-click so it opens in your browser.  Chrome may be needed for full emperor compatibility.
+Final output will be in the folder named for your input within the "core_diversity" folder within the folder where your OTU table resides (eg, swarm_otus_d1/OTU_tables_blast_tax/core_diversity/03_table/).  Look for the file called index.html and double-click so it opens in your browser.  Chrome may be needed for full emperor compatibility.
