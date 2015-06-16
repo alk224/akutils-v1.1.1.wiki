@@ -3,14 +3,18 @@ Process an OTU table through various diversity analyses.
 
 **Usage (order is important):**
 
-    cdiv_for_nonnormalized_tables.sh (otu_table) (output_dir) (mapping_file) (comma_separated_categories) (rarefaction_depth) (processors_to_use) (tree_file)
+    cdiv_graphs_and_stats_workflow.sh (input_table_prefix or input_table) (mapping_file) (comma_separated_categories) (processors_to_use) (tree_file)
 
-        (tree_file) is optional.  Analysis will be nonphylogenetic
-        if no tree file is supplied.
+	Input table for single table mode only
+	Input table prefix for batch mode (execute within existing dir)
+	Table prefix precedes \"_table_hdf5.biom\"
+
+	<tree_file> is optional.  Analysis will be nonphylogenetic if no
+	tree file is supplied.
 
 **Example:**
 
-    cdiv_for_nonnormalized_tables.sh OTU_table.biom core_div map.txt Site,Date 1000 12 phylogeny.tre
+    cdiv_graphs_and_stats_workflow.sh OTU_table.biom core_div map.txt Site,Date 12 phylogeny.tre
 
 Example command will process the table, OTU_table.biom using the mapping
 file, map.txt, and categories Site and Date through the workflow on 12
