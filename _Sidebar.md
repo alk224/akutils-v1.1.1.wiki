@@ -1,5 +1,5 @@
 [AKUTILS WIKI HOME](https://github.com/alk224/akutils/wiki)  
-[Workflow example](https://github.com/alk224/akutils/wiki/Workflow-example)  
+[Data processing tutorial](https://github.com/alk224/akutils/wiki/Data-processing-tutorial)  
 ***
 **Script pages:**  
 [akutils_command_list.sh](https://github.com/alk224/akutils/wiki/akutils_command_list.sh)  
