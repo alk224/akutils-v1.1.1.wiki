@@ -15,7 +15,7 @@ Process an OTU table through various diversity analyses.
 
 **Example (single table mode):**
 
-    cdiv_graphs_and_stats_workflow.sh swarm_otus_d1/OTU_tables_blast_tax/03_table_hdf5.biom core_div map.txt Site,Date 12 phylogeny.tre
+    cdiv_graphs_and_stats_workflow.sh swarm_otus_d1/OTU_tables_blast_tax/03_table_hdf5.biom map.txt Site,Date 12 phylogeny.tre
 
 Example command will process the table, 03_table_hdf5.biom using the mapping
 file, map.txt, and categories Site and Date through the workflow on 12
@@ -28,7 +28,7 @@ swarm_otus_d1/OTU_tables_blast_tax/core_diversity/03_table/index.html.
 
 **Example (batch mode):**
 
-    cdiv_graphs_and_stats_workflow.sh 03 core_div map.txt Site,Date 12 phylogeny.tre
+    cdiv_graphs_and_stats_workflow.sh 03 map.txt Site,Date 12 phylogeny.tre
 
 Example command will search through OTU table subdirectories for tables that
 begin with "03" (eg, 03_table_hdf5.biom) and process all that are found using
