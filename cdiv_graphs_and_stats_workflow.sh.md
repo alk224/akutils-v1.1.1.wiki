@@ -60,6 +60,7 @@ OTUs, and abundance-based OTU filtering at some level (e.g. 0.005%).
 
 **Produces the following outputs:**
 
+    Summary stats of OTUs per L7 taxon (~species-level)
     Taxonomy plots by sample
     Taxonomy plots by category
     Alpha diversity plots
