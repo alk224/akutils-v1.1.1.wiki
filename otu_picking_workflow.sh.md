@@ -105,7 +105,7 @@ these tables:
 
 If you run in mode 16S, all filtered tables are automatically filtered to contain only matches to Bacteria and Archaea.  If you run in mode ITS, all filtered tables are automatically filtered to contain only matches to Fungi.
 
-Requires the following dependencies to run all steps:
+**Required dependencies:**
 
         1) QIIME 1.9.0 (qiime.org)
         2) vsearch (https://github.com/torognes/vsearch)
