@@ -19,7 +19,7 @@ If you get a large number (thousands), all is good.  If you get zero or a small 
      strip_primers.sh primerfile.txt read1.fq read2.fq index1.fq index2.fq
 
 
-**4 - Remove PhiX contamination:**  PhiX is more of a problem for single-indexed designs than dual-indexed, but is probably worth removing either way.  Use the [PhiX_filtering_workflow.sh](https://github.com/alk224/akutils/wiki) script (Specific to MiSeq fastq headers due to the search strings used).  If you have dual indexes, run the [concatenate_fastqs.sh](https://github.com/alk224/akutils/wiki/concatenate_fastqs.sh) first to combine your indexes.
+**4 - Remove PhiX contamination:**  PhiX is more of a problem for single-indexed designs than dual-indexed, but is probably worth removing either way.  Use the [PhiX_filtering_workflow.sh](https://github.com/alk224/akutils/wiki/PhiX_filtering_workflow.sh) script (Specific to MiSeq fastq headers due to the search strings used).  If you have dual indexes, run the [concatenate_fastqs.sh](https://github.com/alk224/akutils/wiki/concatenate_fastqs.sh) first to combine your indexes.
 
      concatenate_fastqs.sh (fastq1) (fastq2)
 
