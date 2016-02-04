@@ -1,5 +1,11 @@
 Welcome to the akutils wiki!
 
+***
+
+This repository is no longer maintained. For even better akutils, check out [akutils v1.2](https://github.com/alk224/akutils-v1.2/wiki).  
+
+***
+
 These are scripts I wrote to become more productive in processing MiSeq amplicon data for my dissertation.  I am screening 16S (515F/806R) and ITS2 (primers not yet published) and sometimes work on other loci for other people (eg LSU, SSU, nifH).
 
 Calling any script with no argument will display usage (except a few) and all scripts have --help and -h functionality.
