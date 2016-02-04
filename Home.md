@@ -2,7 +2,9 @@ Welcome to the akutils wiki!
 
 ***
 
-This repository is no longer maintained. For even better akutils, check out [akutils v1.2](https://github.com/alk224/akutils-v1.2/wiki).  
+This repository is no longer maintained. 
+
+### For even better akutils, check out [akutils v1.2](https://github.com/alk224/akutils-v1.2/wiki).  
 
 ***
 
